@@ -1,8 +1,8 @@
 - 👋 Hi, I’m Elena.
 
-- 🌱 I’m currently a 4th-year Software Engineering student
+- 🌱 Software engineer with 4.5 years experience 
 
-- 📫 My LinkedIn: https://www.linkedin.com/in/elena-chuprina/
+- 📫 My LinkedIn: https://www.linkedin.com/in/elena-golovanov/
 
 <!---
 elenach2/elenach2 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
